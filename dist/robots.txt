@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hopechat.chat/sitemap.xml
